@@ -1,0 +1,119 @@
+ReactJS
+=================
+created and maintained by Facebook(now Meta)
+Released:2013
+Library of JavaScript(not a full framework) for building user interface.
+Most commonly used frontend libraries for web development.
+Pre-requisites:HTML,CSS,JS
+
+Why ReactJS
+==============
+1.Fast UI -> Use virtual DOM(if we create any change in component it is not reload entire page.Only reload the changed component.    components are the building blocks of React Application,they can be reused)
+2.Reusable components
+3.Easy to learn
+4.Big community
+5.JSX-combination of JS and XML.
+6.ReactJS is used to create single page application.
+7.Less Coding and more functionality.
+
+Core Concepts in ReactJS
+===========================
+1.Components
+2.JSX(JavaScript XML)
+3.Props(Properties)
+4.State
+5.Event Handling
+6.Hooks
+7.UseEffect(Lifecycle in Functional components)
+8.Virtual DOM
+9.Conditional Rendering
+10.Lists and keys
+11.Routing
+12.Context API
+
+
+1.Components
+===============
+    Building blocks of React UI.
+    A component is a reusable piece of UI.
+    Two Main Types:
+    a.Functional Components(most commonly used now)
+    b.Class Components(older)
+
+
+Installation
+================
+1. npx create-react-app
+2. npm create vite@latest(new version) 
+
+
+features
+----------
+Uses class syntax
+Uses this.state and this.setState()
+Lifecycle methods like (componentDidMount,componentDidUpdate,componentWillUnmount)
+
+Lifecycle methods in class components
+=====================================
+In React class components,lifecycle methods are special methods that allow you to hook
+
+Mounting Phase
+when the component is created and inserted into the DOM.
+methods
+--------
+constructor - initialize state and binds methods.
+static getDerivedStateFromProps(props,state) - Updates state based on props(rarely used)
+render() - Renders the JSX UI(required method)
+componentDidMount() - Runs after first render, used for 
+
+
+Updating Phase
+----------------
+When the component is re-rendered due to changes in pros or state.
+
+methods
+-----------
+static getDerivedStateFromPros() - sync state when pros change
+shouldComponentUpdate(nextPros,nextState) - Returns true/false to allow/prevent re-render.
+render() -Renders again
+getSnapshotBeforeUpdate(prevProps,prevState) - Captures info(like scroll pos)
+
+Unmounting Phase
+------------------
+When the component is removed from the DOM
+method
+=====
+componentWillUnmount() - Cleanup(remove event listeners,cancel API calls)
+
+
+Function Components Vs Class Components
+1.Function Components(Modern Way - with Hooks)
+    Features
+    Simpler and shorter way
+
+
+We use react router DOM (an external package) to convert a react single page application. 
+use navigate: to navigate to each page based on function we use hook  
+
+Nested Routing:Routing inside another router.
+Dynamic Routing:To change dynamically.We add a variable part.we use useParam.
+Hooks:Predefined function in ReactJs.To get state and lifecycle methods in class components.
+
+Hooks
+======
+useState() : Store and update values(like count).Eg:Click counter,form input
+useEffect() : Run code when page loads/updates.Eg:Show message,fetch data from API.
+            To maintain the side effects of components.(side effect means extra things in components)
+            syntax : useEffect(()=>{.....},[])
+            array is dependency array.
+useContext() :Share data across components.Eg:Theme(dark/light),language,user info.
+useRef() : Access input boxes or DOM elements.Eg:Focus input automatically.
+useNavigate() : Navigate to different pages.Eg:After login,go to dashboard.
+useMemo()
+useCallback()
+useReducer()
+useLayoutEffect()
+
+useState():
+
+Axios:Third party library.To create http methods(GET,POST,PUT,DELETE).There is no need of conversion of json data,it will automatically convert.for connect backend and frontend

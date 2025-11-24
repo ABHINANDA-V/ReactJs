@@ -1,0 +1,8 @@
+Session Storage
+=================
+Used to store data temporarily.Storage space is 5MB.Even if we close the browser the data will be remove.
+syntax:
+sessionStorage.SetItem('key','value')   
+sessionStorage.getItem('key')
+sessionStorage.removeItem('key')
+sessionStorage.clear()

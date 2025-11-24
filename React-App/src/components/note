@@ -1,0 +1,7 @@
+Props and State
+===================
+props(properties)
+Used to pass data from a parent component to a child component.
+It is readonly(child component cannot be change the data passed from parent component).
+
+Props Drilling:passing data from parent to grand child.

@@ -1,0 +1,36 @@
+*
+{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.main
+{
+    display:flex;   
+}
+.navbar
+{
+    width:200px;
+    height: 100vh;
+    background-color:black;
+}
+
+.linkclass
+{
+
+    padding: 30px;
+    font-size:25px;
+    font-weight: bold;
+    display:flex;
+    flex-direction: column;
+}
+.link
+{
+    color:rgb(218, 178, 118);
+}
+.logo
+{
+   margin:30px 40px;
+    font-size: 30px; 
+}

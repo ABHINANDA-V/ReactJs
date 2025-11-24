@@ -1,0 +1,7 @@
+Local Storage:Storage space of browser.used to store data permanently.Stored as key value pairs.Data will be deleted when it is manually deleted.
+
+syntax:
+localStorage.SetItem('key','value')   
+localStorage.getItem('key')
+localStorage.removeItem('key')
+localStorage.clear()

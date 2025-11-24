@@ -1,0 +1,25 @@
+.ulclass
+{
+  margin-bottom: 30px;
+}
+.liclass
+{
+  list-style: none;
+  padding: 5px;
+}
+.divclass
+{
+  margin-left: 45px;
+  display: flex;
+  flex-wrap: wrap;
+}
+.headclass
+{
+  text-align: center;
+  color: green;
+}
+.img
+{
+  width:200px;
+  height: 280px;
+}

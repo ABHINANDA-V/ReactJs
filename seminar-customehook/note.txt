@@ -1,0 +1,13 @@
+Custome Hook
+====================
+A custome hook is a reusable function in ReactJS that start with the prefix 'use' and allows you to reuse the logic that involves React features like state,effects etc.
+That is we can build our own (custome) hooks that uses the built-in hooks(useState,useEffects etc).
+The main advantages of custome hook is reusability and avoid code duplication.This makes the code clean.
+
+syntax
+=======
+function useCustomeHook()
+{
+    //use React hooks here
+    return something;
+}

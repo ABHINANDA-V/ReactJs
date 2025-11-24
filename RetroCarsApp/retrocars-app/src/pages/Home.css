@@ -1,0 +1,35 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.homeSection
+{
+    background-color: black;
+    padding: 40px;
+}
+.welcomeCard
+{
+    width:1150px;
+    height: 300px;
+    border-radius: 10px;
+    margin: auto;
+    border:1px solid gold;
+    background-color: rgba(0, 128, 0, 0.178);
+    padding: 40px;
+
+}  
+.welcomeTitle
+{
+    font-size: 70px;
+    text-transform: uppercase;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+
+}
+.welcomeText
+{
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif;
+}
